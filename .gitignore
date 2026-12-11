@@ -1,0 +1,17 @@
+# Compiled build files
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+
+# IDE workspace metadata
+.metadata/
+
+# Operating system files
+.DS_Store
+Thumbs.db
